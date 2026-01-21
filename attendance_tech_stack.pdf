@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2738 >>
+stream
+BT /F1 20 Tf 54 718 Td (Face Attendance Tracking System ? Tech Stack) Tj ET
+BT /F1 10 Tf 54 698 Td (Generated on 2025-09-21 11:44:44Z \(UTC\)) Tj ET
+BT /F1 14 Tf 54 678 Td (Backend \(API Layer\)) Tj ET
+BT /F1 11 Tf 72 658 Td (? Python 3.11 \(virtualenv .venv\)) Tj ET
+BT /F1 11 Tf 72 642 Td (? FastAPI \(routing, validation\)) Tj ET
+BT /F1 11 Tf 72 626 Td (? Uvicorn \(ASGI dev server, --reload\)) Tj ET
+BT /F1 11 Tf 72 610 Td (? Starlette \(under FastAPI\)) Tj ET
+BT /F1 11 Tf 72 594 Td (? Pydantic \(request/response models\)) Tj ET
+BT /F1 11 Tf 72 578 Td (? CORS middleware \(open origins for development\)) Tj ET
+BT /F1 14 Tf 54 556 Td (Face Recognition Core) Tj ET
+BT /F1 11 Tf 72 536 Td (? OpenCV \(cv2\) ? image I/O, color conversion, quality checks) Tj ET
+BT /F1 11 Tf 72 520 Td (? face_recognition \(dlib\) ? HOG/CNN face detection & 128-D embeddings) Tj ET
+BT /F1 11 Tf 72 504 Td (? NumPy ? vector math \(L2 distance, nearest-neighbor\)) Tj ET
+BT /F1 14 Tf 54 482 Td (Storage & Data Files) Tj ET
+BT /F1 11 Tf 72 462 Td (? CSV \(Excel-friendly\): students.csv, attendance/attendance.csv) Tj ET
+BT /F1 11 Tf 72 446 Td (? Pickle: data/encodings.pkl \(student_id ? embedding\(s\)\)) Tj ET
+BT /F1 11 Tf 72 430 Td (? Face images archive: data/faces/{student_id}_{timestamp}.jpg) Tj ET
+BT /F1 14 Tf 54 408 Td (API Endpoints) Tj ET
+BT /F1 11 Tf 72 388 Td (? GET /health ? server check) Tj ET
+BT /F1 11 Tf 72 372 Td (? POST /enroll ? \(image, name\) ? save face image + encoding) Tj ET
+BT /F1 11 Tf 72 356 Td (? POST /detect ? \(image, source\) ? recognize + mark attendance, return boxes) Tj ET
+BT /F1 11 Tf 72 340 Td (? GET /students ? list students) Tj ET
+BT /F1 11 Tf 72 324 Td (? GET /attendance/today ? today?s logs \(UTC timestamps\)) Tj ET
+BT /F1 11 Tf 72 308 Td (? GET /attendance/export ? CSV download) Tj ET
+BT /F1 14 Tf 54 286 Td (Web Dashboard \(UI\)) Tj ET
+BT /F1 11 Tf 72 266 Td (? Vanilla HTML/CSS/JS \(no framework\)) Tj ET
+BT /F1 11 Tf 72 250 Td (? WebRTC getUserMedia\(\) ? webcam capture) Tj ET
+BT /F1 11 Tf 72 234 Td (? Canvas overlay ? face rectangles + name/ID) Tj ET
+BT /F1 11 Tf 72 218 Td (? Auto-capture loop every 2?3s, downscale to ~640px, JPEG q~0.7) Tj ET
+BT /F1 11 Tf 72 202 Td (? Live attendance table, auto-refresh \(IST 12?hour display\)) Tj ET
+BT /F1 14 Tf 54 180 Td (Dev & Sharing) Tj ET
+BT /F1 11 Tf 72 160 Td (? VS Code + PowerShell) Tj ET
+BT /F1 11 Tf 72 144 Td (? curl.exe for endpoint tests) Tj ET
+BT /F1 11 Tf 72 128 Td (? ngrok / Cloudflare Tunnel ? HTTPS public link for demos) Tj ET
+BT /F1 14 Tf 54 106 Td (Security \(Optional\)) Tj ET
+BT /F1 11 Tf 72 86 Td (? Header-based API key \(x-api-key\) for protected routes) Tj ET
+BT /F1 11 Tf 54 74 Td (... \(truncated for one-page PDF\) ...) Tj ET
+endstream
+
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000002870 00000 n 
+0000002996 00000 n 
+0000003053 00000 n 
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+3102
+%%EOF
